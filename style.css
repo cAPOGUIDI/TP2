@@ -1,0 +1,319 @@
+/*
+\\Author: David GUIDITA
+\\Company: ISEN Yncréa Ouest
+\\Email: david.guidita@isen-ouest.yncrea.fr
+\\Created Date: 04-Apr-2025 - 09:17
+\\Last Modified: 23-Apr-2025 - 11:46
+*/
+
+/* Body commun aux trois pages*/
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    background-color: #EADDC4;
+    font-family: Verdana;
+    text-align: center;
+}
+
+
+/* titre commun aux trois pages*/
+
+#title {
+    font-size: 3em;
+    font-family: Georgia; 
+    font-family: "Marko One", serif;
+    font-weight: bold;
+    font-style: normal;
+    color: #CC6600;
+    text-shadow: .2em .2em #D3D3D3; 
+    text-transform: uppercase;
+    letter-spacing: 0.5em;
+}
+
+
+/* pied de page commun aux trois pages*/
+
+footer {
+    background-color: #783F27;
+    padding: 0.5em 0.5em 0.5em 0.5em;          
+
+}
+
+
+/* texte footer commun aux trois pages*/
+#txtfooter {
+    color: #EADDC4;
+    font-size: 0.8em; 
+}
+
+
+/* image dans navigation commune aux trois pages*/
+
+#imgI {
+    height: 50px;
+    /* Ajuster la hauteur */
+    width: 100px;
+    /* Garder les proportions */
+    object-fit: contain;
+    /* Éviter la déformation */
+    margin: 0.5em;
+    /* Ajouter un peu d'espace autour de l'image */
+    
+}
+
+/* liste non ordonnée commune aux trois pages*/
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* Aligne les items verticalement au centre */
+    justify-content: space-around;
+    /* Ajoute de l'espace entre les items */
+    list-style: none;
+    /* Supprime les puces des listes */
+    padding: 0.5em 1em;
+    /* Ajoute un peu d'espace interne */
+    background-color: #783F27;
+    /* Couleur de fond */
+    margin: 0;
+    /* Supprime les marges externes */
+
+
+}
+/* Bloques de liens pour la navigation communs aux trois pages*/
+.ok {
+    display: flex;
+    /* Active le mode flexbox */
+    justify-content: center;
+    /* Centre horizontalement */
+    align-items: center;
+    /* Centre verticalement */
+    border: 1px solid #DC6903;
+    /* Bordure de 1px, style solid */
+    border-radius: 0.5em;
+    /* Coins arrondis */
+  padding: 0.5em 1em 0.5em 1em;
+    background-color: #783F27;
+    /* Couleur de fond par défaut */
+    text-align: center;
+    /* Centre le texte */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    /* Transition fluide */
+    color: #DC6903;
+    /* Couleur du texte */
+}
+
+
+/* Bloques de liens pour la navigation communs aux trois pages (changement de couleur quand curseur dessus)*/
+
+.ok:hover {
+    background-color: #EADDC4;
+    /* Couleur de fond au survol */
+    color: #F9AB33;
+    /* Couleur du texte au survol */
+}
+
+/* caractéristiques internes des Bloques de liens pour la navigation communs aux trois pages*/
+
+nav ul li a {
+    color: inherit;
+    /* Hérite de la couleur du texte du parent */
+    text-decoration: none;
+    /* Supprime le soulignement */
+    display: flex;
+    /* Active le mode flexbox */
+    justify-content: center;
+    /* Centre horizontalement */
+    align-items: center;
+    /* Centre verticalement */
+    width: 100%;
+    /* Prend toute la largeur du parent */
+    height: 100%;
+    /* Prend toute la hauteur du parent */
+}
+
+/* Pour centrer le tableau de la page accueil.html*/
+table {
+    margin: 0 auto;
+    /* Centre le tableau horizontalement */
+    text-align: center;
+    /* Centre le texte à l'intérieur des cellules */
+
+}
+
+/* Titre la page accueil.html*/
+
+.titre {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #7A0002;
+}
+
+
+/* Vu que je ne suis pas payé, j'arrête de commenter*/
+.authentification {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centre les éléments horizontalement */
+    justify-content: center;
+    /* Centre les éléments verticalement */
+    border: 5px double #783F27;
+    /* Bordure de style double, couleur #783F27 */
+    border-radius: 25px;
+    /* Coins arrondis de 25px */
+    padding: 1em;
+    /* Marges internes de 1em */
+    width: 80%;
+    /* Largeur de 100% */
+    margin: 2.5%; 
+    /* Marge externe de 2.5% */
+}
+
+
+.boutton {
+    background-color: #783F27; /* Couleur de l’arrière-plan */
+    border: none; /* Aucun style de bordure */
+    border-radius: 12px; /* Taille des coins de la bordure */
+    height: 30px; /* Hauteur du bouton */
+    margin-top: 10px; /* Taille de la marge externe haute */
+    color: #D3D3D3; /* Couleur du texte */
+    cursor: grab; /* Curseur en mode "grab" */
+    text-align: center; /* Centre le texte */
+    padding: 0 1em; /* Ajoute un peu d'espace interne horizontal */
+    font-size: 1em; /* Taille du texte */
+    transition: background-color 0.3s ease; /* Transition fluide pour l'effet au survol */
+}
+
+.boutton:hover {
+    background-color: #F9AB33; /* Change la couleur de fond au survol */
+    color: #FFFFFF; /* Change la couleur du texte au survol */
+    cursor: grabbing; /* Change le curseur en mode "grabbing" */
+}
+
+#remember{
+    width: 1.15em;
+    height: 1.15em;
+}
+#login {
+    border-radius:18px;
+    padding-top: 4px;
+    padding-bottom: 0;
+    padding-right: 20px;
+    padding-left: 20px;
+    font-size: 18px;
+    /* Taille de la police */
+
+}
+
+#password {
+    border-radius: 18px;
+    padding-top: 4px;
+    padding-bottom: 0;
+    padding-right: 20px;
+    padding-left: 20px;
+    font-size: 18px;
+    /* Taille de la police */
+}
+
+.ligne {
+    display: contents; /* Permet de conserver la structure de la grille */
+}
+
+
+.btcheckbox {
+    display: flex;
+    align-items: center; /* Aligne verticalement la case et le texte */
+    gap: 10px;
+    /* Espace entre la case et le texte */
+    margin-left:90px;
+    white-space: nowrap; /* Empêche le texte de se couper */
+}
+
+.formulaire {
+    display: grid; /* Active la grille */
+    grid-template-columns: 10rem 20rem; /* Définit la largeur des colonnes */
+    gap: 10px 20px; /* Espacement entre les lignes et colonnes */
+    align-content: center; /* Aligne verticalement les éléments */
+    justify-content: center; /* Centre horizontalement les éléments */
+}
+
+.chat{
+    border: 5px double #783F27;
+    /* Bordure de style double, couleur #783F27 */
+    border-radius: 25px;
+    /* Coins arrondis de 25px */
+    padding: 20px 50px;
+    /* Marges internes de 1em */
+    width: 900px;
+    /* Largeur de 100% */
+    margin: 2.5%;  /* Marge externe de 2.5% */
+    margin-top: 1px; /* Marge externe haute de 1px */
+   
+}
+
+select{
+    width: 190px;
+    height: 30px;
+    color: #783F27;
+    /* Couleur du texte */
+    background-color: #eeeeee;
+    /* Couleur de l’arrière-plan */
+    border-radius: 5px;
+    /* Taille des coins de la bordure */
+    box-shadow: 4px 4px 10px #d2cece;
+    /* Ombre avec offset-x, offset-y, flou et couleur */
+
+}
+
+textarea{
+    border: dotted; /* Bordure de style pointillé */
+    background-color: #ded1c5;
+    /* Couleur de l’arrière-plan */
+    cursor: not-allowed;
+    /* Curseur en mode "not-allowed" */
+    width: 100%;
+    /* Largeur de 100% */
+}
+.formulairechat {
+    display: grid;
+    grid-template-rows: 2rem 10rem 2rem; /* Définit la hauteur des lignes */
+    grid-template-columns: 1fr 1fr; /* Définit la largeur des colonnes */
+    gap: 1em; /* Espacement entre les lignes et colonnes */
+   
+}
+
+.lignechat1 {
+    display: contents; /* Permet de conserver la structure de la grille */
+}
+
+.lignechat1 .one {
+    grid-row-start: 1;
+    grid-column-end:1 ;
+}
+.lignechat1 .two {
+    grid-row-start: 1;  
+    grid-column:span 2 ; /* Prend toute la largeur de la grille */
+    
+}
+.lignechat2{
+    display: contents; /* Permet de conserver la structure de la grille */
+    
+}
+.lignechat2 textarea {
+    grid-row-start: 2;
+    grid-column: span 3 ; /* Prend toute la largeur de la grille */ 
+}
+
+.lignechat3{
+    display: contents; /* Permet de conserver la structure de la grille */
+}
+
+.lignechat3 span{
+    grid-row-start:3 ;
+    grid-column: span 3 ; /* Prend toute la largeur de la grille */
+}

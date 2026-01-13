@@ -1,0 +1,83 @@
+<!--
+\\Author: David GUIDITA
+\\Company: ISEN Yncréa Ouest
+\\Email: david.guidita@isen-ouest.yncrea.fr
+\\Created Date: 04-Apr-2025 - 09:17
+\\Last Modified: 23-Apr-2025 - 11:46
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title> Chat en Ligne</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marko+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1 id="title">Chat en Ligne</h1>
+        <nav>
+            <ul>
+                <li><a href="https://web.isen-ouest.fr" target="_blank"><img id="imgI" src="images/logoisen.jpg"
+                            alt=" Logo ISEN" /></a> </li>
+                <li class="ok"><a href="accueil.html">Acceuil</a></li>
+                <li class="ok"><a href="authentification.html">Chat</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 class="titre">Chat</h1>
+
+    <section class="chat">
+        <form class="formulairechat" action="authentification.html" method="post">
+
+            <div class="lignechat1">
+                <span class="one">
+                    <label for="canaux">Canaux:</label>
+                    <select name="Canaux" id="Canaux">
+                        <option value="EBTG">--Choisissez un canal--</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+                </span>
+
+                <span class="two">
+                    <label for="Rafraichissement">Rafraîchissement:</label>
+                    <input type="text" id="login" name="Rafraichissement"
+                        placeholder="Entrez le délai de rafraîchissement">
+                    <label for="secondes">secondes</label>
+                </span>
+
+            </div>
+
+            <div class="lignechat2">
+                <textarea name="message" id="message" cols="100" rows="10" readonly></textarea>
+            </div>
+
+            <div class="lignechat3">
+                <span>
+                    <label for="message">Message >:</label>
+                    <input type="text" id="login" name="message" placeholder="Entrez votre message" required>
+                    <input type="submit" value="Se déconnecter" class="boutton">
+                    <input type="reset" value="Envoyer" class="boutton">
+                </span>
+
+            </div>
+        </form>
+    </section>
+    <footer>
+        <p id="txtfooter">All content copyright &copy A3 </p>
+        <a href="https://web.isen-ouest.fr" target="_blank">Lien vers la page du Programmeur</a>
+
+    </footer>
+</body>
+
+</html>

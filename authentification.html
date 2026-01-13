@@ -1,0 +1,73 @@
+<!--
+\\Author: David GUIDITA
+\\Company: ISEN Yncréa Ouest
+\\Email: david.guidita@isen-ouest.yncrea.fr
+\\Created Date: 04-Apr-2025 - 09:17
+\\Last Modified: 23-Apr-2025 - 11:46
+-->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <title> Chat en Ligne</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marko+One&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    <header>
+        <h1 id="title">Chat en Ligne</h1>
+        <nav>
+            <ul>
+                <li><a href="https://web.isen-ouest.fr" target="_blank"><img id="imgI" src="images/logoisen.jpg"
+                            alt=" Logo ISEN" /></a> </li>
+
+                <li class="ok"><a href="accueil.html">Acceuil</a></li>
+
+            </ul>
+
+        </nav>
+    </header>
+    <br><br>
+
+
+
+    <section class="authentification">
+
+        <h1 class="titre">Authentification</h1>
+        
+        <form action="chat.html" method="get" class="formulaire">
+            <div class="ligne">
+                <label for="login">Login :</label>
+                <input type="text" id="login" placeholder="Entrez votre login" name="login" required>
+            </div>
+            <div class="ligne">
+                <label for="password">Mot de passe :</label>
+                <input type="password" id="password" name="password" placeholder="Entrez votre mot de passe" required>
+            </div>
+            <div class="btcheckbox">
+                <input class="boutton" type="submit" value="Se connecter">
+                <input type="reset" class="boutton" value="Effacer">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Rester connecté</label>
+            </div>
+        </form>
+
+
+    </section>
+    <br><br>
+    <footer>
+        <p id="txtfooter">All content copyright &copy A3 </p>
+        <a href="https://web.isen-ouest.fr" target="_blank">Lien vers la page du Programmeur</a>
+
+    </footer>
+</body>
+
+
+</html>
